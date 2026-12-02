@@ -50,14 +50,10 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-o
 .eyebrow-number { color: var(--ink); font-weight: 800; }
 .eyebrow-divider { width: 21px; height: 1px; background: var(--line); }
 
-.primary-button { min-height: 56px; display: inline-flex; align-items: center; justify-content: space-between; gap: 44px; padding: 0 9px 0 20px; border: 1px solid var(--ink); border-radius: var(--control-radius); background: var(--ink); color: #fff; font-size: 14px; font-weight: 650; transition: background .18s ease, transform .18s var(--ease); }
+.primary-button { min-height: 56px; display: inline-flex; align-items: center; justify-content: space-between; gap: 44px; padding: 0 20px; border: 1px solid var(--ink); border-radius: 10px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 650; transition: background .18s ease, transform .18s var(--ease); }
 .primary-button:hover { background: #303030; }
 .primary-button:active { background: #414141; transform: scale(.98); transition-duration: .06s; }
-.button-arrow { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 3px; background: #fff; color: var(--ink); font-size: 19px; font-weight: 400; }
-.intro .primary-button { padding-right: 20px; border-radius: 4px; }
-.intro .button-arrow { width: 20px; height: 20px; border-radius: 0; background: transparent; color: inherit; }
-.result-actions .primary-button { padding-right: 20px; border-radius: 4px; }
-.result-actions .button-arrow { width: 20px; height: 20px; border-radius: 0; background: transparent; color: inherit; }
+.button-arrow { width: 20px; height: 20px; display: grid; place-items: center; color: inherit; font-size: 19px; font-weight: 400; }
 .link-button, .text-button { min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--ink); font-size: 13px; font-weight: 640; text-align: left; transition: opacity .18s ease, transform .18s var(--ease); }
 .link-button { display: inline-flex; align-items: center; gap: 12px; border-bottom: 1px solid var(--ink); }
 .link-button:hover, .text-button:hover { opacity: .58; }
