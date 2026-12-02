@@ -61,6 +61,22 @@ const QUESTIONS = [
 ];
 
 const app = document.querySelector('#app');
+const themeToggle = document.querySelector('#theme-toggle');
+const themeMeta = document.querySelector('meta[name="theme-color"]');
+function syncThemeToggle() {
+  const dark = document.documentElement.dataset.theme === 'dark';
+  themeToggle.setAttribute('aria-label', dark ? '라이트 모드로 전환' : '다크 모드로 전환');
+  themeToggle.setAttribute('aria-pressed', String(dark));
+  themeToggle.querySelector('.theme-toggle-label').textContent = dark ? '라이트 모드' : '다크 모드';
+  themeMeta.content = dark ? '#000000' : '#ffffff';
+}
+themeToggle.addEventListener('click', () => {
+  const nextTheme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+  document.documentElement.dataset.theme = nextTheme;
+  try { localStorage.setItem('type-tech-theme', nextTheme); } catch { /* Storage may be unavailable in local browsing. */ }
+  syncThemeToggle();
+});
+syncThemeToggle();
 const state = { screen: 'intro', index: 0, answers: Array(QUESTIONS.length).fill(null), result: null, typesReturn: 'intro', depth: 0 };
 let renderedScreen = null;
 let renderedQuizIndex = null;
