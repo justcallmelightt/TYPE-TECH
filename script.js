@@ -5,6 +5,7 @@ const TYPES = {
   python: { name: 'Python', accent: '#3776AB', pale: '#e7eef5', logo: 'python', lead: '복잡한 이야기도 쉽게 풀어내는 다정한 탐험가', reason: '새로운 분야를 배우는 데 거리낌이 없고, 어려운 생각도 쉬운 말로 나눌 줄 압니다. 궁금한 것이 생기면 차근차근 파고들죠. 여러 분야에서 쓰이는 Python처럼, 당신의 가능성은 한곳에 머물지 않아요.', description: '읽기 쉬운 문법으로 다양한 프로그램을 만들 수 있는 프로그래밍 언어예요. 자동화, 데이터 분석, 인공지능, 웹 개발 등 여러 분야에서 쓰여요.', tags: ['배움', '설명력', '개방성'] },
   rust: { name: 'Rust', accent: '#6a4c3c', pale: '#f3e8e0', logo: 'rust', lead: '보이지 않는 부분까지 믿음직하게 챙기는 수호자', reason: '빨리 끝내는 것보다 제대로 해내는 데 마음이 갑니다. 문제가 생기기 전에 작은 징후를 알아보고, 한번 맡은 일은 끝까지 책임지죠. 안정적인 기반을 중시하는 Rust처럼, 당신은 곁에 있는 사람에게 신뢰를 줍니다.', description: '속도와 메모리 안전성을 중요하게 다루는 프로그래밍 언어예요. 운영체제나 개발 도구처럼 성능과 안정성이 필요한 소프트웨어를 만드는 데 쓰여요.', tags: ['책임감', '집중력', '안정감'] },
   css: { name: 'CSS', accent: '#663399', pale: '#f0e7f7', logo: 'css', lead: '평범한 순간을 나답게 바꾸는 감각가', reason: '다른 사람이 지나치는 작은 차이를 잘 발견합니다. 같은 내용이라도 어떻게 전하느냐에 따라 느낌이 달라진다는 걸 알죠. 화면의 인상을 만드는 CSS처럼, 당신은 일상에 자기만의 결을 더합니다.', description: '웹페이지의 모양과 배치를 정하는 스타일 언어예요. 색상, 글꼴, 간격, 화면 크기에 따른 레이아웃을 조절해요.', tags: ['관찰력', '표현력', '감각'] },
+  html: { name: 'HTML', accent: '#E34F26', pale: '#fbe9e2', logo: 'html', lead: '모두가 길을 찾을 수 있게 뼈대를 세우는 사람', reason: '복잡한 이야기를 만나면 먼저 중요한 내용을 골라 순서를 잡습니다. 누구나 쉽게 이해하고 다음 단계로 나아갈 수 있도록 길을 만들어 주죠. 페이지의 구조를 세우는 HTML처럼, 당신은 좋은 시작을 만드는 사람이에요.', description: '웹페이지의 제목, 문단, 링크, 이미지 같은 내용과 구조를 만드는 마크업 언어예요. 브라우저가 무엇을 보여주고 각 요소가 어떤 역할인지 이해하도록 도와줘요.', tags: ['구조화', '명료함', '기초'] },
   sql: { name: 'SQL', accent: '#0F766E', pale: '#e5f2f0', logo: 'sql', lead: '흩어진 정보에서 핵심을 찾아내는 분석가', reason: '복잡한 이야기를 들으면 먼저 정보를 나누고, 무엇이 중요한지 차근차근 살펴봅니다. 서로 다른 조각 사이에서 반복되는 흐름과 답을 찾아내죠. 데이터를 묻고 정리해 필요한 결과를 찾는 SQL처럼, 당신은 중요한 단서를 놓치지 않는 분석가예요.', description: '데이터베이스의 정보를 조회하고 정리하는 데 쓰는 언어예요. 조건에 맞는 데이터를 찾거나 새 정보를 추가·수정할 수 있어요.', tags: ['분석력', '정리력', '핵심 파악'] }
 };
 
@@ -15,6 +16,7 @@ const TYPE_INSIGHTS = {
   python: '낯선 주제도 자기만의 속도로 쉽게 풀어내요.',
   rust: '작은 위험을 먼저 살피고, 맡은 일은 끝까지 지켜요.',
   css: '남들이 놓친 작은 디테일로 평범한 순간을 바꿔요.',
+  html: '복잡한 내용도 누구나 따라올 수 있게 순서를 세워요.',
   sql: '복잡한 이야기에서 중요한 단서를 먼저 찾아내요.'
 };
 
@@ -25,7 +27,18 @@ const TYPE_LEARNING = {
   python: { use: '반복되는 일을 자동화하거나 데이터를 정리하고 분석할 때 자주 사용해요.', concept: '반복문', example: 'for name in ["CSS", "SQL"]:\n    print(name)', outcome: 'CSS와 SQL이 차례로 한 줄씩 출력돼요.' },
   rust: { use: '빠른 속도와 메모리 안전성이 중요한 개발 도구나 시스템 프로그램을 만들 때 사용해요.', concept: '변수와 타입', example: 'let count: i32 = 3;\nprintln!("{count}");', outcome: 'count를 정수로 선언하고 3을 출력해요.' },
   css: { use: '웹페이지의 색, 글꼴, 여백과 화면 크기에 따른 배치를 꾸밀 때 사용해요.', concept: '선택자', example: '.card {\n  color: rebeccapurple;\n}', outcome: 'card 클래스를 가진 요소의 글자색이 보라색으로 바뀌어요.' },
+  html: { use: '웹사이트의 글과 이미지, 버튼, 링크를 의미에 맞게 배치해 페이지의 기본 구조를 만들 때 사용해요.', concept: '요소', example: '<h1>안녕, HTML!</h1>\n<p>첫 번째 페이지예요.</p>', outcome: '큰 제목과 그 아래 문단이 화면에 나타나요.' },
   sql: { use: '쇼핑몰의 상품이나 도서관의 책처럼 저장된 데이터 중 필요한 항목을 찾을 때 사용해요.', concept: '조건 조회', example: 'SELECT name\nFROM books\nWHERE available = TRUE;', outcome: '대출 가능한 책의 이름만 조회해요.' }
+};
+
+const LIGHTFRAME_PROJECTS = {
+  flutter: { title: 'FlutterDemo', role: 'Dart와 Flutter로 앱 화면을 만드는 실험을 했어요.', url: 'https://github.com/justcallmelightt/FlutterDemo' },
+  javascript: { title: 'TYPE / TECH', role: '질문 전환과 결과 계산, 공유 기능을 JavaScript로 만들었어요.', url: 'https://github.com/justcallmelightt/TYPE-TECH', more: [{ title: 'Skillstudio', role: '스킬 작성 화면의 상호작용을 JavaScript로 만들었어요.', url: 'https://github.com/justcallmelightt/Skillstudio' }] },
+  typescript: { title: 'Storyframe', role: '이야기 편집 화면의 동작과 상태를 TypeScript로 구성했어요.', url: 'https://github.com/justcallmelightt/Storyframe', more: [{ title: 'Light Intelligence', role: 'AI 대화 화면의 인터페이스를 TypeScript로 만들었어요.', url: 'https://github.com/justcallmelightt/Light-intelligence' }] },
+  python: { title: 'EcoCheck', role: '서울시 수거함 원본 데이터를 서비스용 형식으로 바꾸는 스크립트에 Python을 사용했어요.', url: 'https://github.com/justcallmelightt/EcoCheck' },
+  css: { title: 'CSSLetter', role: '편지를 꾸미고 읽는 화면의 색과 배치를 CSS로 만들었어요.', url: 'https://github.com/justcallmelightt/CSSLetter', more: [{ title: 'Lightframe', role: '브랜드 소개 화면의 타이포그래피와 레이아웃을 CSS로 표현했어요.', url: 'https://github.com/justcallmelightt/Lightframe.' }] },
+  html: { title: 'CSSLetter', role: '편지 작성과 감상 화면의 내용 구조를 HTML로 만들었어요.', url: 'https://github.com/justcallmelightt/CSSLetter', more: [{ title: 'Lightframe', role: '브랜드 소개 페이지의 콘텐츠 구조를 HTML로 만들었어요.', url: 'https://github.com/justcallmelightt/Lightframe.' }] },
+  sql: { title: 'EcoCheck', role: '수거함 위치 데이터를 저장하고 조회하는 SQL을 작성했어요.', url: 'https://github.com/justcallmelightt/EcoCheck' }
 };
 
 function supportingReason(reason) {
@@ -35,16 +48,16 @@ function supportingReason(reason) {
 
 const QUESTIONS = [
   { title: '새로운 모임에 처음 갔을 때, 나는?', answers: [
-    ['먼저 말을 걸며 분위기를 연다', 'javascript'], ['사람들의 대화를 듣고 자연스럽게 섞인다', 'flutter'], ['모임의 흐름을 살피며 천천히 적응한다', 'rust'], ['눈에 띄는 작은 디테일에 관심이 간다', 'css']
+    ['먼저 말을 걸며 분위기를 연다', 'javascript'], ['사람들의 대화를 듣고 자연스럽게 섞인다', 'flutter'], ['대화 주제를 정리해 모두가 참여할 흐름을 만든다', 'html'], ['눈에 띄는 작은 디테일에 관심이 간다', 'css']
   ]},
   { title: '친구들과 여행을 준비한다면?', answers: [
-    ['후기와 조건을 비교해 효율적인 동선을 짠다', 'sql'], ['처음 보는 장소를 찾아 제안한다', 'python'], ['모두의 취향을 모아 일정을 조율한다', 'flutter'], ['이 여행만의 특별한 분위기를 만든다', 'css']
+    ['후기와 조건을 비교해 효율적인 동선을 짠다', 'sql'], ['처음 보는 장소를 찾아 제안한다', 'python'], ['날짜와 장소를 한눈에 볼 계획표로 정리한다', 'html'], ['이 여행만의 특별한 분위기를 만든다', 'css']
   ]},
   { title: '갑자기 계획이 바뀌었어요. 내 반응은?', answers: [
     ['괜찮아! 새로운 방법을 바로 시도한다', 'javascript'], ['변경된 조건을 정리하고 다시 계획한다', 'typescript'], ['다들 편한 방향으로 빠르게 맞춘다', 'flutter'], ['놓친 것은 없는지 먼저 확인한다', 'rust']
   ]},
   { title: '마음에 드는 취미를 발견하면?', answers: [
-    ['일단 시작하고 하면서 배운다', 'javascript'], ['원리와 다른 활용법까지 찾아본다', 'python'], ['도구를 고르고 탄탄하게 익힌다', 'rust'], ['내 취향대로 조금씩 꾸며 간다', 'css']
+    ['일단 시작하고 하면서 배운다', 'javascript'], ['기본부터 차례대로 배워 나만의 순서를 만든다', 'html'], ['도구를 고르고 탄탄하게 익힌다', 'rust'], ['내 취향대로 조금씩 꾸며 간다', 'css']
   ]},
   { title: '팀에서 내가 가장 편한 역할은?', answers: [
     ['서로 다른 의견을 이어 주는 사람', 'flutter'], ['여러 의견에서 공통점과 핵심을 찾는 사람', 'sql'], ['막힌 부분을 깊이 파고드는 사람', 'rust'], ['새로운 방향을 제안하는 사람', 'javascript']
@@ -53,7 +66,7 @@ const QUESTIONS = [
     ['마음을 듣고 함께 생각을 풀어 본다', 'python'], ['상황을 차분히 정리해 준다', 'typescript'], ['그 친구만의 마음을 섬세하게 읽는다', 'css'], ['도움이 필요할 때 끝까지 곁에 있는다', 'rust']
   ]},
   { title: '완성한 결과물을 볼 때 먼저 보이는 것은?', answers: [
-    ['사람들이 실제로 즐길 수 있는지', 'flutter'], ['한눈에 전달되는 느낌과 디테일', 'css'], ['숫자와 기록을 보고 실제 효과를 확인한다', 'sql'], ['배운 것을 다음에 어떻게 쓸지', 'python']
+    ['사람들이 실제로 즐길 수 있는지', 'flutter'], ['필요한 내용이 빠짐없이 잘 정리됐는지', 'html'], ['숫자와 기록을 보고 실제 효과를 확인한다', 'sql'], ['배운 것을 다음에 어떻게 쓸지', 'python']
   ]},
   { title: '나에게 가장 기분 좋은 순간은?', answers: [
     ['새로운 것을 이해했을 때', 'python'], ['서로 같은 그림을 보고 움직일 때', 'typescript'], ['믿고 맡겨도 된다는 말을 들을 때', 'rust'], ['흩어진 정보에서 필요한 답을 찾아냈을 때', 'sql']
@@ -179,6 +192,7 @@ function highlightExample(code, typeKey) {
     else if (keywords.has(token)) kind = 'keyword';
     else if (types.has(token)) kind = 'type';
     else if (functions.has(token)) kind = 'function';
+    else if (typeKey === 'html' && ['h1', 'p'].includes(token)) kind = 'selector';
     else if (typeKey === 'css' && code[match.index - 1] === '.') kind = 'selector';
     else if (typeKey === 'css' && token === 'color') kind = 'property';
     else if (typeKey === 'css' && token === 'rebeccapurple') kind = 'string';
@@ -226,7 +240,7 @@ function renderIntro() {
 
 function renderTypes() {
   app.innerHTML = `<section class="types-view" aria-labelledby="types-title">
-    <div class="types-heading"><div><p class="eyebrow"><span class="eyebrow-number">02 / 03</span> 유형 둘러보기</p><h1 id="types-title" tabindex="-1">서로 다른<br><span class="types-gradient">일곱 가지 방식.</span></h1></div><p class="types-intro">정답에 가까운 유형은 없어요. 저마다 다른 강점을 기술 이름으로 표현했습니다.</p></div>
+    <div class="types-heading"><div><p class="eyebrow"><span class="eyebrow-number">02 / 03</span> 유형 둘러보기</p><h1 id="types-title" tabindex="-1">서로 다른<br><span class="types-gradient">여덟 가지 방식.</span></h1></div><p class="types-intro">정답에 가까운 유형은 없어요. 저마다 다른 강점을 기술 이름으로 표현했습니다.</p></div>
     <div class="types-list">${Object.entries(TYPES).map(([id, type], index) => `<article class="type-row type--${id}" style="--type-color:${type.accent};--row-delay:${70 + index * 45}ms"><span class="type-number">${String(index + 1).padStart(2, '0')}</span><div class="type-logo"><img src="assets/logos/${type.logo}.svg" alt="" width="56" height="56"></div><div class="type-description"><h2 class="type-name">${type.name}</h2><p>${type.lead}</p></div><div class="tag-row">${type.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}</div></article>`).join('')}</div>
     <div class="types-actions"><button class="primary-button" id="types-start" type="button"><span>검사 시작하기</span><span class="button-arrow" aria-hidden="true">↗</span></button><button class="link-button" id="types-back" type="button">${state.typesReturn === 'result' ? '내 결과로 돌아가기' : '처음으로 돌아가기'} <span aria-hidden="true">→</span></button></div>
   </section>`;
@@ -304,11 +318,14 @@ function calculateResult() {
 function renderResult() {
   const type = TYPES[state.result];
   const learning = TYPE_LEARNING[state.result];
-  const subjectParticle = ['python', 'sql'].includes(state.result) ? '은' : '는';
+  const project = LIGHTFRAME_PROJECTS[state.result];
+  const projectEntries = project ? [project, ...(project.more || [])] : [];
+  const projectParticle = ['python', 'html', 'sql'].includes(state.result) ? '과' : '와';
+  const subjectParticle = ['python', 'html', 'sql'].includes(state.result) ? '은' : '는';
   app.innerHTML = `<section class="result type--${state.result}" style="--type-color:${type.accent}" aria-labelledby="result-title">
     <div class="result-top"><p class="eyebrow"><span class="eyebrow-number">03 / 03</span> 당신의 유형</p><span class="result-seal">Result</span></div>
     <div class="result-layout"><div class="result-identity"><div class="result-art" aria-hidden="true"><img src="assets/logos/${type.logo}.svg" alt="" width="116" height="116"></div><h1 id="result-title" tabindex="-1">당신은<br><span class="type-name">${type.name}</span> 유형입니다</h1><p class="result-lead">${type.lead}</p><div class="result-story"><p class="result-interpretation">${TYPE_INSIGHTS[state.result]} ${supportingReason(type.reason)}</p><div class="tag-row">${type.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}</div></div><p class="result-note">재미로 보는 유형 해석이며, 사람을 하나의 유형으로 단정하지 않아요.</p></div>
-    <div class="result-detail"><details class="tech-explainer"><summary><span>${type.name}${subjectParticle} 어떤 기술인가요?</span><span class="tech-explainer-icon" aria-hidden="true"></span></summary><p>${type.description}</p></details><details class="tech-explainer"><summary><span>${type.name}${subjectParticle} 어디에 쓰이나요?</span><span class="tech-explainer-icon" aria-hidden="true"></span></summary><p>${learning.use}</p></details><details class="tech-explainer"><summary><span>${type.name}${subjectParticle} 어떻게 쓰나요?</span><span class="tech-explainer-icon" aria-hidden="true"></span></summary><p class="tech-example-label">${learning.concept}</p><pre class="tech-example"><code>${highlightExample(learning.example, state.result)}</code></pre><p>${learning.outcome}</p></details></div></div>
+    <div class="result-detail"><details class="tech-explainer"><summary><span>${type.name}${subjectParticle} 어떤 기술인가요?</span><span class="tech-explainer-icon" aria-hidden="true"></span></summary><p>${type.description}</p></details><details class="tech-explainer"><summary><span>${type.name}${subjectParticle} 어디에 쓰이나요?</span><span class="tech-explainer-icon" aria-hidden="true"></span></summary><p>${learning.use}</p></details><details class="tech-explainer"><summary><span>${type.name}${subjectParticle} 어떻게 쓰나요?</span><span class="tech-explainer-icon" aria-hidden="true"></span></summary><p class="tech-example-label">${learning.concept}</p><pre class="tech-example"><code>${highlightExample(learning.example, state.result)}</code></pre><p>${learning.outcome}</p></details><details class="tech-explainer lightframe-explainer"><summary><span>${type.name}${projectParticle} Lightframe</span><span class="tech-explainer-icon" aria-hidden="true"></span></summary>${projectEntries.length ? `<div class="lightframe-project-list">${projectEntries.map(item => `<p><strong>${item.title}</strong> · ${item.role} <a class="lightframe-project-link" href="${item.url}" target="_blank" rel="noopener noreferrer" aria-label="GitHub에서 ${item.title} 프로젝트 보기 (새 창)">GitHub에서 보기 ↗</a></p>`).join('')}</div>` : '<p>아직 공개한 Rust 프로젝트는 없어요.</p>'}</details></div></div>
     <div class="result-actions"><button class="primary-button" id="share" type="button"><span>결과 공유하기</span><span class="button-arrow" aria-hidden="true">↗</span></button><button class="secondary-button" id="all-types" type="button">다른 유형 보기 <span aria-hidden="true">→</span></button><button class="secondary-button" id="restart" type="button">다시 해보기 <span aria-hidden="true">↺</span></button></div><p class="share-note" id="share-note" role="status"></p>
   </section>`;
   initializeResultArtReveal();
