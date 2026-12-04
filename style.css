@@ -20,7 +20,7 @@
   --button-ink: #ffffff;
   --button-hover: #303030;
   --button-active: #414141;
-  --lightframe-gradient: linear-gradient(102deg, #007c70 0%, #1737d7 18%, #7b14ed 32%, #dd19e9 46%, #f06ca8 59%, #ffdc58 73%, #c8c5ee 86%, #007c70 100%);
+  --lightframe-gradient: linear-gradient(102deg, #007c70 0%, #1737d7 18%, #7b14ed 32%, #dd19e9 46%, #f06ca8 59%, #ffdc58 73%, #c8c5ee 100%);
   --ease: cubic-bezier(.22, .8, .2, 1);
   --control-radius: 6px;
   font-family: Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
@@ -201,9 +201,11 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-o
 @keyframes tech-close-spin-out { from { transform: rotate(45deg); } to { transform: rotate(405deg); } }
 .tech-explainer > p { margin: 0 0 18px; color: var(--soft); font-size: 14px; line-height: 1.75; word-break: keep-all; text-wrap: pretty; }
 .lightframe-explainer summary span:first-child { background: var(--lightframe-gradient); background-clip: text; -webkit-background-clip: text; color: transparent; }
-.lightframe-project-list { padding-bottom: 12px; }
-.lightframe-project-list p { margin: 0 0 14px; color: var(--soft); font-size: 14px; line-height: 1.65; word-break: keep-all; }
+.lightframe-project-list { padding-top: 4px; }
+.lightframe-project-list p { margin: 0 0 12px; color: var(--soft); font-size: 14px; line-height: 1.65; word-break: keep-all; }
+.lightframe-project-list p:last-child { margin-bottom: 0; }
 .lightframe-project-list strong { color: var(--ink); font-weight: 650; }
+.lightframe-project-links { display: inline-flex; gap: 12px; margin-left: 4px; white-space: nowrap; }
 .lightframe-project-link { color: var(--ink); font-weight: 580; text-decoration: underline; text-decoration-color: var(--quiet); text-underline-offset: 3px; transition: opacity .18s ease; }
 .lightframe-project-link:hover { opacity: .6; }
 .lightframe-project-link:active { opacity: .4; }
