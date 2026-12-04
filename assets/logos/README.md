@@ -5,3 +5,5 @@ The JavaScript, Python, Rust, and CSS SVG shapes are from [Simple Icons](https:/
 Simple Icons is distributed under [CC0 1.0](https://github.com/simple-icons/simple-icons/blob/develop/LICENSE.md). Brand names and trademarks remain with their respective owners. This personality test is not affiliated with those projects.
 
 The HTML5 badge is the official [W3C HTML5 mark](https://www.w3.org/html/logo/), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+The React icon is from the [official React documentation repository](https://github.com/reactjs/react.dev/blob/main/public/images/brand/logo_dark.svg).

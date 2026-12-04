@@ -2,6 +2,7 @@ const TYPES = {
   flutter: { name: 'Flutter', accent: '#02569B', pale: '#e3f2fa', logo: 'flutter', lead: '어디서든 자연스럽게 어울리는 유연한 연결자', reason: '당신은 새로운 환경에 들어가도 사람들과 금세 호흡을 맞춥니다. 서로 다른 생각을 한데 모아 보기 좋은 결과로 만드는 것을 즐기죠. 다양한 환경에서 하나의 경험을 만들어 내는 Flutter처럼, 당신의 장점은 유연함과 조화로움이에요.', description: 'Google이 만든 앱 개발 도구예요. 하나의 코드로 iOS, Android, 웹 등 여러 플랫폼에서 앱 화면과 기능을 만들 수 있어요.', tags: ['적응력', '협업', '균형감'] },
   javascript: { name: 'JavaScript', accent: '#E0C919', pale: '#f7edcb', logo: 'javascript', lead: '생각보다 행동이 빠른 에너지 메이커', reason: '떠오른 아이디어를 오래 묵혀 두기보다 일단 움직여 보는 편이에요. 상황에 맞춰 빠르게 반응하고 주변 분위기까지 생기 있게 만들죠. 웹에 활기를 더하는 JavaScript처럼, 당신은 어디서든 새로운 가능성을 시작합니다.', description: '웹페이지에 동작과 상호작용을 더하는 프로그래밍 언어예요. 브라우저뿐 아니라 서버와 여러 앱 환경에서도 사용돼요.', tags: ['실행력', '호기심', '순발력'] },
   typescript: { name: 'TypeScript', accent: '#3178C6', pale: '#e4edf7', logo: 'typescript', lead: '배려 깊은 기준으로 함께 오래 가는 설계자', reason: '작은 약속을 소중히 여기고, 모두가 이해할 수 있도록 생각을 정리합니다. 서두르기보다 실수를 줄일 방법을 먼저 살피죠. 분명한 기준으로 협업을 돕는 TypeScript처럼, 당신이 있으면 일이 한층 든든해집니다.', description: 'JavaScript에 타입 표기를 더한 프로그래밍 언어예요. 코드를 실행하기 전에 오류를 찾고, 규모가 큰 프로그램도 더 명확하게 관리하도록 도와줘요.', tags: ['명확함', '신뢰', '계획성'] },
+  react: { name: 'React', accent: '#58C4DC', pale: '#e7f7fa', logo: 'react', lead: '작은 조각을 연결해 살아 있는 경험을 만드는 사람', reason: '큰 문제도 작은 부분으로 나누면 더 선명하게 보입니다. 사람들의 반응을 살피며 필요한 부분을 고치고, 각자의 역할을 연결해 하나의 흐름으로 만들죠. 작은 구성 요소를 모아 화면을 만드는 React처럼, 당신은 변화에 맞춰 경험을 다듬어 갑니다.', description: '사용자 인터페이스를 만드는 JavaScript 라이브러리예요. 화면을 재사용 가능한 컴포넌트로 나누고, 데이터가 바뀌면 필요한 화면을 갱신해요.', tags: ['연결력', '관찰력', '유연함'] },
   python: { name: 'Python', accent: '#3776AB', pale: '#e7eef5', logo: 'python', lead: '복잡한 이야기도 쉽게 풀어내는 다정한 탐험가', reason: '새로운 분야를 배우는 데 거리낌이 없고, 어려운 생각도 쉬운 말로 나눌 줄 압니다. 궁금한 것이 생기면 차근차근 파고들죠. 여러 분야에서 쓰이는 Python처럼, 당신의 가능성은 한곳에 머물지 않아요.', description: '읽기 쉬운 문법으로 다양한 프로그램을 만들 수 있는 프로그래밍 언어예요. 자동화, 데이터 분석, 인공지능, 웹 개발 등 여러 분야에서 쓰여요.', tags: ['배움', '설명력', '개방성'] },
   rust: { name: 'Rust', accent: '#6a4c3c', pale: '#f3e8e0', logo: 'rust', lead: '보이지 않는 부분까지 믿음직하게 챙기는 수호자', reason: '빨리 끝내는 것보다 제대로 해내는 데 마음이 갑니다. 문제가 생기기 전에 작은 징후를 알아보고, 한번 맡은 일은 끝까지 책임지죠. 안정적인 기반을 중시하는 Rust처럼, 당신은 곁에 있는 사람에게 신뢰를 줍니다.', description: '속도와 메모리 안전성을 중요하게 다루는 프로그래밍 언어예요. 운영체제나 개발 도구처럼 성능과 안정성이 필요한 소프트웨어를 만드는 데 쓰여요.', tags: ['책임감', '집중력', '안정감'] },
   css: { name: 'CSS', accent: '#663399', pale: '#f0e7f7', logo: 'css', lead: '평범한 순간을 나답게 바꾸는 감각가', reason: '다른 사람이 지나치는 작은 차이를 잘 발견합니다. 같은 내용이라도 어떻게 전하느냐에 따라 느낌이 달라진다는 걸 알죠. 화면의 인상을 만드는 CSS처럼, 당신은 일상에 자기만의 결을 더합니다.', description: '웹페이지의 모양과 배치를 정하는 스타일 언어예요. 색상, 글꼴, 간격, 화면 크기에 따른 레이아웃을 조절해요.', tags: ['관찰력', '표현력', '감각'] },
@@ -13,6 +14,7 @@ const TYPE_INSIGHTS = {
   flutter: '새로운 자리에서도 사람들의 리듬을 금세 맞춰요.',
   javascript: '떠오른 아이디어를 오래 묵히지 않고 바로 움직여요.',
   typescript: '작은 약속을 지키고, 함께 이해할 기준을 세워요.',
+  react: '작은 부분을 연결하고, 반응을 보며 계속 다듬어요.',
   python: '낯선 주제도 자기만의 속도로 쉽게 풀어내요.',
   rust: '작은 위험을 먼저 살피고, 맡은 일은 끝까지 지켜요.',
   css: '남들이 놓친 작은 디테일로 평범한 순간을 바꿔요.',
@@ -24,6 +26,7 @@ const TYPE_LEARNING = {
   flutter: { use: '하나의 코드로 휴대전화와 웹에서 쓸 앱을 만들 때 사용해요. 화면을 작은 위젯으로 조립하는 방식이 핵심이에요.', concept: '위젯', example: "Text('안녕, Flutter!')", outcome: 'Text 위젯이 화면에 “안녕, Flutter!”라는 글자를 보여줘요.' },
   javascript: { use: '버튼을 눌렀을 때 화면이 바뀌거나, 입력에 맞춰 내용을 보여주는 웹 기능에 쓰여요.', concept: '변수', example: 'const name = "JavaScript";\nconsole.log(name);', outcome: 'name에 저장한 JavaScript가 콘솔에 출력돼요.' },
   typescript: { use: '여러 사람이 함께 만드는 웹 서비스에서 값의 종류를 미리 정해 실수를 줄일 때 유용해요.', concept: '타입', example: 'const count: number = 3;\nconsole.log(count);', outcome: 'count는 숫자라는 약속을 갖고, 실행하면 3이 출력돼요.' },
+  react: { use: '상태에 따라 내용이 달라지는 웹 화면을 만들 때 사용해요. 버튼, 카드 같은 부분을 컴포넌트로 나누어 다시 쓸 수 있어요.', concept: '컴포넌트', example: 'function Greeting() {\n  return <h1>안녕하세요!</h1>;\n}', outcome: 'Greeting 컴포넌트를 화면에 넣으면 인사말 제목이 보여요.' },
   python: { use: '반복되는 일을 자동화하거나 데이터를 정리하고 분석할 때 자주 사용해요.', concept: '반복문', example: 'for name in ["CSS", "SQL"]:\n    print(name)', outcome: 'CSS와 SQL이 차례로 한 줄씩 출력돼요.' },
   rust: { use: '빠른 속도와 메모리 안전성이 중요한 개발 도구나 시스템 프로그램을 만들 때 사용해요.', concept: '변수와 타입', example: 'let count: i32 = 3;\nprintln!("{count}");', outcome: 'count를 정수로 선언하고 3을 출력해요.' },
   css: { use: '웹페이지의 색, 글꼴, 여백과 화면 크기에 따른 배치를 꾸밀 때 사용해요.', concept: '선택자', example: '.card {\n  color: rebeccapurple;\n}', outcome: 'card 클래스를 가진 요소의 글자색이 보라색으로 바뀌어요.' },
@@ -35,6 +38,7 @@ const LIGHTFRAME_PROJECTS = {
   flutter: { title: 'FlutterDemo', role: 'Dart와 Flutter로 앱 화면을 만드는 실험을 했어요.', url: 'https://github.com/justcallmelightt/FlutterDemo' },
   javascript: { title: 'TYPE / TECH', role: '질문 전환과 결과 계산, 공유 기능을 JavaScript로 만들었어요.', url: 'https://github.com/justcallmelightt/TYPE-TECH', site: 'https://justcallmelightt.github.io/TYPE-TECH/', more: [{ title: 'Skillstudio', role: '스킬 작성 화면의 상호작용을 JavaScript로 만들었어요.', url: 'https://github.com/justcallmelightt/Skillstudio', site: 'https://skillstudio0.vercel.app/' }] },
   typescript: { title: 'Storyframe', role: '이야기 편집 화면의 동작과 상태를 TypeScript로 구성했어요.', url: 'https://github.com/justcallmelightt/Storyframe', site: 'https://storyframe0.vercel.app/', more: [{ title: 'Light Intelligence', role: 'AI 대화 화면의 인터페이스를 TypeScript로 만들었어요.', url: 'https://github.com/justcallmelightt/Light-intelligence', site: 'https://light-intelli.vercel.app/' }] },
+  react: { title: 'Storyframe', role: '이야기 편집 화면을 React 컴포넌트로 구성했어요.', url: 'https://github.com/justcallmelightt/Storyframe', site: 'https://storyframe0.vercel.app/' },
   python: { title: 'EcoCheck', role: '서울시 수거함 원본 데이터를 서비스용 형식으로 바꾸는 스크립트에 Python을 사용했어요.', url: 'https://github.com/justcallmelightt/EcoCheck' },
   css: { title: 'CSSLetter', role: '편지를 꾸미고 읽는 화면의 색과 배치를 CSS로 만들었어요.', url: 'https://github.com/justcallmelightt/CSSLetter', site: 'https://cssletter.vercel.app/', more: [{ title: 'Lightframe', role: '브랜드 소개 화면의 타이포그래피와 레이아웃을 CSS로 표현했어요.', url: 'https://github.com/justcallmelightt/Lightframe.', site: 'https://lightframe0.vercel.app/' }] },
   html: { title: 'CSSLetter', role: '편지 작성과 감상 화면의 내용 구조를 HTML로 만들었어요.', url: 'https://github.com/justcallmelightt/CSSLetter', site: 'https://cssletter.vercel.app/', more: [{ title: 'Lightframe', role: '브랜드 소개 페이지의 콘텐츠 구조를 HTML로 만들었어요.', url: 'https://github.com/justcallmelightt/Lightframe.', site: 'https://lightframe0.vercel.app/' }] },
@@ -48,7 +52,7 @@ function supportingReason(reason) {
 
 const QUESTIONS = [
   { title: '새로운 모임에 처음 갔을 때, 나는?', answers: [
-    ['먼저 말을 걸며 분위기를 연다', 'javascript'], ['사람들의 대화를 듣고 자연스럽게 섞인다', 'flutter'], ['대화 주제를 정리해 모두가 참여할 흐름을 만든다', 'html'], ['눈에 띄는 작은 디테일에 관심이 간다', 'css']
+    ['먼저 말을 걸며 분위기를 연다', 'javascript'], ['사람들의 대화를 듣고 자연스럽게 섞인다', 'flutter'], ['한 사람씩 반응을 살피며 대화를 이어 준다', 'react'], ['눈에 띄는 작은 디테일에 관심이 간다', 'css']
   ]},
   { title: '친구들과 여행을 준비한다면?', answers: [
     ['후기와 조건을 비교해 효율적인 동선을 짠다', 'sql'], ['처음 보는 장소를 찾아 제안한다', 'python'], ['날짜와 장소를 한눈에 볼 계획표로 정리한다', 'html'], ['이 여행만의 특별한 분위기를 만든다', 'css']
@@ -57,7 +61,7 @@ const QUESTIONS = [
     ['괜찮아! 새로운 방법을 바로 시도한다', 'javascript'], ['변경된 조건을 정리하고 다시 계획한다', 'typescript'], ['다들 편한 방향으로 빠르게 맞춘다', 'flutter'], ['놓친 것은 없는지 먼저 확인한다', 'rust']
   ]},
   { title: '마음에 드는 취미를 발견하면?', answers: [
-    ['일단 시작하고 하면서 배운다', 'javascript'], ['기본부터 차례대로 배워 나만의 순서를 만든다', 'html'], ['도구를 고르고 탄탄하게 익힌다', 'rust'], ['내 취향대로 조금씩 꾸며 간다', 'css']
+    ['일단 시작하고 하면서 배운다', 'javascript'], ['기본부터 차례대로 배워 나만의 순서를 만든다', 'html'], ['작은 것부터 만들어 보며 계속 개선한다', 'react'], ['내 취향대로 조금씩 꾸며 간다', 'css']
   ]},
   { title: '팀에서 내가 가장 편한 역할은?', answers: [
     ['서로 다른 의견을 이어 주는 사람', 'flutter'], ['여러 의견에서 공통점과 핵심을 찾는 사람', 'sql'], ['막힌 부분을 깊이 파고드는 사람', 'rust'], ['새로운 방향을 제안하는 사람', 'javascript']
@@ -66,7 +70,7 @@ const QUESTIONS = [
     ['마음을 듣고 함께 생각을 풀어 본다', 'python'], ['상황을 차분히 정리해 준다', 'typescript'], ['그 친구만의 마음을 섬세하게 읽는다', 'css'], ['도움이 필요할 때 끝까지 곁에 있는다', 'rust']
   ]},
   { title: '완성한 결과물을 볼 때 먼저 보이는 것은?', answers: [
-    ['사람들이 실제로 즐길 수 있는지', 'flutter'], ['필요한 내용이 빠짐없이 잘 정리됐는지', 'html'], ['숫자와 기록을 보고 실제 효과를 확인한다', 'sql'], ['배운 것을 다음에 어떻게 쓸지', 'python']
+    ['사람들이 어디서 막히고 어떻게 반응하는지', 'react'], ['필요한 내용이 빠짐없이 잘 정리됐는지', 'html'], ['숫자와 기록을 보고 실제 효과를 확인한다', 'sql'], ['배운 것을 다음에 어떻게 쓸지', 'python']
   ]},
   { title: '나에게 가장 기분 좋은 순간은?', answers: [
     ['새로운 것을 이해했을 때', 'python'], ['서로 같은 그림을 보고 움직일 때', 'typescript'], ['믿고 맡겨도 된다는 말을 들을 때', 'rust'], ['흩어진 정보에서 필요한 답을 찾아냈을 때', 'sql']
@@ -176,7 +180,7 @@ function escapeHtml(value) {
 }
 
 function highlightExample(code, typeKey) {
-  const keywords = new Set(['const', 'for', 'in', 'let', 'SELECT', 'FROM', 'WHERE', 'TRUE']);
+  const keywords = new Set(['const', 'for', 'in', 'let', 'return', 'function', 'SELECT', 'FROM', 'WHERE', 'TRUE']);
   const types = new Set(['number', 'i32']);
   const functions = new Set(['Text', 'print', 'println', 'log']);
   const tokens = /"(?:\\.|[^"\\])*"|'(?:\\.|[^'\\])*'|\b\d+(?:\.\d+)?\b|\b[A-Za-z_][A-Za-z_0-9]*\b|[^\w\s]/g;
@@ -192,7 +196,7 @@ function highlightExample(code, typeKey) {
     else if (keywords.has(token)) kind = 'keyword';
     else if (types.has(token)) kind = 'type';
     else if (functions.has(token)) kind = 'function';
-    else if (typeKey === 'html' && ['h1', 'p'].includes(token)) kind = 'selector';
+    else if (['html', 'react'].includes(typeKey) && ['h1', 'p'].includes(token)) kind = 'selector';
     else if (typeKey === 'css' && code[match.index - 1] === '.') kind = 'selector';
     else if (typeKey === 'css' && token === 'color') kind = 'property';
     else if (typeKey === 'css' && token === 'rebeccapurple') kind = 'string';
