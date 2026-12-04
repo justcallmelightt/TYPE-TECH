@@ -200,7 +200,9 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-o
 @keyframes tech-close-spin-in { from { transform: rotate(45deg); } to { transform: rotate(405deg); } }
 @keyframes tech-close-spin-out { from { transform: rotate(45deg); } to { transform: rotate(405deg); } }
 .tech-explainer > p { margin: 0 0 18px; color: var(--soft); font-size: 14px; line-height: 1.75; word-break: keep-all; text-wrap: pretty; }
-.lightframe-explainer summary span:first-child { background: var(--lightframe-gradient); background-clip: text; -webkit-background-clip: text; color: transparent; }
+.lightframe-explainer summary span:first-child { background: var(--lightframe-gradient); background-size: 125% 100%; background-position: 0% 50%; background-clip: text; -webkit-background-clip: text; color: transparent; transition: background-position .65s cubic-bezier(.22, .8, .2, 1); }
+.lightframe-explainer summary span:first-child:hover,
+.lightframe-explainer summary:focus-visible span:first-child { background-position: 100% 50%; }
 .lightframe-project-list { padding-top: 4px; }
 .lightframe-project-list p { margin: 0 0 12px; color: var(--soft); font-size: 14px; line-height: 1.65; word-break: keep-all; }
 .lightframe-project-list p:last-child { margin-bottom: 0; }
@@ -345,6 +347,9 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-o
   .privacy-list h2 { font-size: 19px; }
 }
 @media (prefers-reduced-motion: reduce) {
+  .lightframe-explainer summary span:first-child { background-size: 100% 100%; background-position: 0% 50% !important; transition: opacity .15s ease !important; }
+  .lightframe-explainer summary span:first-child:hover,
+  .lightframe-explainer summary:focus-visible span:first-child { opacity: .75; }
   .tech-explainer[open] .tech-explainer-icon:hover { animation: none; }
   .tech-explainer[open] .tech-explainer-icon.is-leaving:not(:hover) { animation: none; }
   html { scroll-behavior: auto; }
