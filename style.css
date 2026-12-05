@@ -177,9 +177,8 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-o
 .result h1 { margin-top: 16px; font-size: clamp(52px, 6.1vw, 92px); font-weight: 630; line-height: 1.11; letter-spacing: -.075em; word-break: keep-all; text-wrap: balance; }
 .result h1 span { font-weight: inherit; }
 .result-lead { margin-top: 22px; color: var(--lead); font-size: clamp(19px, 1.9vw, 25px); font-weight: 620; line-height: 1.4; letter-spacing: -.025em; word-break: keep-all; }
-.result-story { max-width: 44ch; margin-top: 20px; }
+.result-story { width: 100%; max-width: 54ch; margin-top: 20px; }
 .result-story .result-interpretation { margin: 0; color: var(--soft); font-size: 17px; font-weight: 400; line-height: 1.65; word-break: keep-all; text-wrap: pretty; }
-.result-story .result-interpretation + .result-interpretation { margin-top: 8px; }
 .result-story .tag-row { margin-top: 20px; }
 .result-detail { display: flex; flex-direction: column; padding: clamp(38px, 5vw, 72px) 0 clamp(42px, 5vw, 66px) clamp(34px, 5vw, 70px); border-left: 1px solid var(--line); }
 .detail-number { color: var(--quiet); font-size: 11px; font-weight: 650; letter-spacing: .02em; }
