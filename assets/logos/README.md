@@ -7,3 +7,5 @@ Simple Icons is distributed under [CC0 1.0](https://github.com/simple-icons/simp
 The HTML5 badge is the official [W3C HTML5 mark](https://www.w3.org/html/logo/), licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 The React icon is from the [official React documentation repository](https://github.com/reactjs/react.dev/blob/main/public/images/brand/logo_dark.svg).
+
+The C SVG was supplied by the user and uses the familiar blue hexagonal C mark.
