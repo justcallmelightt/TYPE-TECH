@@ -368,3 +368,7 @@ button:focus-visible, a:focus-visible { outline: 2px solid var(--ink); outline-o
   .primary-button, .link-button, .text-button, .secondary-button, .answer, .privacy-return, .theme-toggle, .lightframe-project-link { transform: none !important; }
   @keyframes fade-only { from { opacity: 0; } to { opacity: 1; } }
 }
+
+/* GitHub uses a monochrome mark in both color schemes. */
+:root[data-theme="dark"] .type--github { --type-color: #f0f3f6 !important; }
+:root[data-theme="dark"] img[src$="github.svg"] { filter: invert(1); }

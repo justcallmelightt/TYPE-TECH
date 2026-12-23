@@ -12,7 +12,7 @@ const { TYPES, QUESTIONS, SCORE_PROFILES, calculateResult } = runInNewContext(
 test('all answers point to two distinct, existing types', () => {
   assert.equal(QUESTIONS.length, 8);
   for (const question of QUESTIONS) {
-    assert.equal(question.answers.length, 4);
+    assert.equal(question.answers.length, 5);
     for (const [, primary, related] of question.answers) {
       assert.ok(TYPES[primary]);
       assert.ok(TYPES[related]);
@@ -25,13 +25,13 @@ test('all possible answer sets yield a supported result with a balanced spread',
   const ids = Object.keys(TYPES);
   const counts = Object.fromEntries(ids.map(id => [id, 0]));
   let ties = 0;
-  const total = 4 ** QUESTIONS.length;
+  const total = QUESTIONS.reduce((total, question) => total * question.answers.length, 1);
 
   for (let combination = 0; combination < total; combination += 1) {
     let value = combination;
-    const answers = QUESTIONS.map(() => {
-      const answer = value % 4;
-      value = Math.floor(value / 4);
+    const answers = QUESTIONS.map(question => {
+      const answer = value % question.answers.length;
+      value = Math.floor(value / question.answers.length);
       return answer;
     });
     const result = calculateResult(answers);
@@ -50,6 +50,6 @@ test('all possible answer sets yield a supported result with a balanced spread',
 
   assert.ok(ties / total < 0.01, `Too many tied combinations: ${ties}`);
   for (const [id, count] of Object.entries(counts)) {
-    assert.ok(count / total >= 0.09 && count / total <= 0.11, `${id}: ${count} / ${total}`);
+    assert.ok(Math.abs(count / total - 1 / ids.length) <= 0.01, `${id}: ${count} / ${total}`);
   }
 });

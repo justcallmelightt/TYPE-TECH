@@ -9,3 +9,7 @@ The HTML5 badge is the official [W3C HTML5 mark](https://www.w3.org/html/logo/),
 The React icon is from the [official React documentation repository](https://github.com/reactjs/react.dev/blob/main/public/images/brand/logo_dark.svg).
 
 The C SVG was supplied by the user and uses the familiar blue hexagonal C mark.
+
+The Swift SVG shape is from [Simple Icons](https://github.com/simple-icons/simple-icons/blob/develop/icons/swift.svg), colored in Swift orange.
+
+Java, GitHub, and C++ SVG marks are from [Devicon](https://github.com/devicons/devicon/tree/master/icons) (MIT license).
